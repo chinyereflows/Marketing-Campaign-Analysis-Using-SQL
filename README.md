@@ -54,12 +54,19 @@ This project consists of data spread across 5 csv files.
 - Which channel brings in the highest-value customers?
 ## Insights
 1. Channel Performance
+<img width="1205" height="619" alt="camp perf 2" src="https://github.com/user-attachments/assets/ec04430e-1551-427c-9f56-b61a0f0b7804" />
+<img width="1201" height="631" alt="camp perf 3" src="https://github.com/user-attachments/assets/7b7d9354-26c0-4acb-94a6-d6a9f2bf4ac7" />
+<img width="1206" height="621" alt="camp perf" src="https://github.com/user-attachments/assets/c0089d17-51a5-48d2-a3cb-a98d98215558" />
+
 
 **Email dominates spend and volume, but Google Ads is the most efficient channel.**
 Email campaigns carry the highest budget at $1,782,410 and generate the most conversions (475 orders) and the most total revenue ($69,107). However, Google Ads with a significantly smaller budget of $118,477 generates $15,598 in revenue and holds the highest ROI at 13.17%, compared to Email's 3.87%.
 This gap shows that while Email wins on scale, Google Ads wins on efficiency. The business is currently underinvesting in a capital-efficient channel.
 
 2. Conversion Funnel
+<img width="1205" height="624" alt="conv funnel" src="https://github.com/user-attachments/assets/951d254b-c671-4530-a901-1af5f1461eff" />
+<img width="1202" height="628" alt="conv funnel 2" src="https://github.com/user-attachments/assets/1c6ba409-083e-4a8f-bdb0-b6800531d479" />
+<img width="1204" height="620" alt="conv funnel 3" src="https://github.com/user-attachments/assets/8a2b9599-7e8f-4cb0-8c42-93873d08e620" />
 
 **Desktop converts slightly better; mobile drives more traffic but leaks more value.**
 Desktop users convert at 24.4% versus mobile's 23.8% a small but meaningful gap when applied across high session volumes. Mobile records the highest number of visits and orders, but the lower conversion rate suggests friction in the mobile purchase journey.
@@ -69,6 +76,9 @@ Facebook ads have the highest conversion rate at 24.93%, followed by Email at 24
 This is a significant funnel leak for a channel that has the highest ROI when it does convert. The high drop-off likely points to a landing page or targeting issue, customers are clicking through but not completing the journey. 
 
 3. Customer Behavior
+<img width="1205" height="618" alt="cus behav" src="https://github.com/user-attachments/assets/f3a7a767-2f4c-4b02-8a23-8778ce5f838b" />
+<img width="1204" height="617" alt="cus behav 2" src="https://github.com/user-attachments/assets/dc52ec4c-1de5-4b62-9826-3b7ceecc9764" />
+<img width="1202" height="617" alt="cus behav 3" src="https://github.com/user-attachments/assets/7d32d70a-e126-4463-9152-428571c42621" />
 
 **The 25–34 age group is the most valuable customer segment.**
 Customers in the 25–34 bracket generate the most revenue, indicating that campaigns designed for this demographic convert better and produce higher returns. This segment should be the primary audience for future campaign targeting.
@@ -78,6 +88,8 @@ The UK holds a conversion rate of 1.03% versus the US at 1.02%. However, the US 
 This is one of the strongest findings in the dataset. It confirms that retention strategies are working and that the business's existing customer base is its most profitable asset. Continued investment in retention, such as loyalty programmes or personalised re-engagement campaigns, carries a measurable and demonstrable return.
 
 4. Ad Effectiveness
+<img width="1203" height="609" alt="image" src="https://github.com/user-attachments/assets/a2261c91-d3a3-4b8c-b132-c7335fe0f620" />
+<img width="1201" height="626" alt="ad eff" src="https://github.com/user-attachments/assets/64d1327d-ba3e-40a8-aa66-dbc63efc7af1" />
 
 **Carousel ads are the top-performing format.**
 Carousels achieve a 1.15% conversion rate and generate $70,655 in revenue, the strongest performance of any ad type. This likely reflects the format's ability to walk customers through a product story progressively, lowering decision friction compared to static single-image ads.
@@ -85,11 +97,15 @@ Carousels achieve a 1.15% conversion rate and generate $70,655 in revenue, the s
 The data shows no consistent correlation between cost-per-click and conversion rate. This is critical for budget decisions; the business should not assume that paying more per click will yield better results. Targeting quality and creative relevance matter more than bid amount.
 
 5. Device Optimization
+<img width="1205" height="620" alt="dev op" src="https://github.com/user-attachments/assets/e028bef6-fb09-424b-964c-553b37cb5005" />
 
 **Mobile has a higher ROI but a lower conversion rate**
 Mobile devices deliver an ROI of 1.109 versus desktops' 1.08, yet mobile converts at 23.8% compared to desktop's 24.4%. This suggests mobile generates relatively strong returns despite customers being less likely to complete a purchase on it. Improving the mobile conversion rate through UX improvements, faster load times, and a simplified checkout flow could make mobile the highest-performing surface across both ROI and conversion volume.
 
 6. Revenue Drivers
+<img width="1203" height="609" alt="rev drive 2" src="https://github.com/user-attachments/assets/f78f91d0-75ea-45ca-98b4-d8f6f6a3d98d" />
+<img width="1202" height="624" alt="rev drive" src="https://github.com/user-attachments/assets/2cb111a8-e249-47d0-8a06-514c5c7a158e" />
+
 
 **Haircare is the primary revenue driver.**
 The haircare category generates $63,708 in revenue, the highest of any product category. This makes it the most logical target for increased marketing investment, dedicated campaign budgets, and promotional activity.
